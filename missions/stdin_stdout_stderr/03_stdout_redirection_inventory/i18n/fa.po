@@ -1,0 +1,36 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_building/Library/Merlin_s_office"
+msgstr  "$GSH_HOME/ghale/sakhteman_asli/ketabkhane/daftar_merlin"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Drawer"
+msgstr  "kesho"
+
+#, sh-format
+msgid   "The content of $inventory_file is invalid.\nYou can check its content with the command\n    § less $inventory_file"
+msgstr  "محتوای $inventory_file معتبر نیست.\nمی‌تونی محتواش رو با این دستور ببینی\n    § less $inventory_file"
+
+#, sh-format
+msgid   "There is no $inventory_file in the drawer..."
+msgstr  "هیچ $inventory_file‌ای تو کشو نیست..."
+
+msgid   "candle"
+msgstr  "sham"
+
+msgid   "grimoire"
+msgstr  "dastoor_joda"
+
+msgid   "inventory.txt"
+msgstr  "daftar_mohavvat.txt"

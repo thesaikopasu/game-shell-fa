@@ -1,0 +1,50 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden/Maze"
+msgstr  "$GSH_HOME/bagh/hezartoo"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "Coin '$coin_name' in your chest is invalid!"
+msgstr  "سکه‌ی «$coin_name» تو صندوقت معتبر نیست!"
+
+#, sh-format
+msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MISSION_NAME)."
+msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
+
+msgid   "GolD_CoiN"
+msgstr  "SekKe_TaLa"
+
+msgid   "Some of the coins are not in your chest!"
+msgstr  "بعضی از سکه‌ها تو صندوقت نیستن!"
+
+#, sh-format
+msgid   "The command 'man' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'man-db')"
+msgstr  "دستور 'man' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'man-db' رو نصب کن)"
+
+msgid   "There are too many gold coins in the maze!"
+msgstr  "سکه‌های طلای زیادی تو هزارتو هست!"
+
+msgid   "There still are some gold coins in the maze!"
+msgstr  "هنوز چند سکه‌ی طلا تو هزارتو هست!"
+
+msgid   "coin"
+msgstr  "sekke"
+
+msgid   "gold_coin"
+msgstr  "sekke_talaee"

@@ -1,0 +1,26 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "Some spells ($nb_spells) are still running!"
+msgstr  "بعضی طلسم‌ها ($nb_spells تا) هنوز فعالن!"
+
+msgid   "You haven't tried using the standard TERM signal on the spell."
+msgstr  "سعی نکردی سیگنال استاندارد TERM رو روی طلسم بفرستی."
+
+msgid   "You'll need to do better than that to kill my spell!"
+msgstr  "برای کشتن طلسم من باید بهتر از این باشی!"
+
+msgid   "spell"
+msgstr  "jadoo"

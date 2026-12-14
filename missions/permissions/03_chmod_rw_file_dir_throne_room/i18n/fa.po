@@ -1,0 +1,43 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_building/Throne_room"
+msgstr  "$GSH_HOME/ghale/sakhteman_asli/otagh_taj"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+#, sh-format
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Safe"
+msgstr  "gavsoghli"
+
+msgid   "The crown in your chest is a fake!"
+msgstr  "تاجی که تو صندوقته تقلبیه!"
+
+msgid   "The crown in your chest is not readable!"
+msgstr  "تاجی که تو صندوقته قابل خوندن نیست!"
+
+msgid   "There is no crown in your chest!"
+msgstr  "هیچ تاجی تو صندوقت نیست!"
+
+msgid   "Those digits are not correct!"
+msgstr  "این رقم‌ها درست نیستن!"
+
+msgid   "What are the 3 digits inscribed on the base of the crown?"
+msgstr  "اون ۳ رقمی که زیر تاج حک شده چیه؟"
+
+msgid   "crown"
+msgstr  "taj"

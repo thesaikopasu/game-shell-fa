@@ -1,0 +1,27 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden/Flower_garden"
+msgstr  "$GSH_HOME/bagh/bagh_gol"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden/Maze"
+msgstr  "$GSH_HOME/bagh/hezartoo"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden/Shed"
+msgstr  "$GSH_HOME/bagh/garaj"
+
+msgid   "You are back at the entrance of the maze..."
+msgstr  "برگشتی به ورودی هزارتو..."
+
+msgid   "bucket"
+msgstr  "satl"
+
+msgid   "flowers"
+msgstr  "gol"
+
+msgid   "wheelbarrow"
+msgstr  "gari_baghi"

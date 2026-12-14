@@ -1,0 +1,32 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_building/Throne_room"
+msgstr  "$GSH_HOME/ghale/sakhteman_asli/otagh_taj"
+
+msgid   "$GSH_HOME/Castle/Cellar"
+msgstr  "$GSH_HOME/ghale/zirzamin"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "The previous to last command is too complex."
+msgstr  "دومین دستور آخر خیلی پیچیده‌ست."
+
+msgid   "The previous to last command must take you to the starting point."
+msgstr  "دومین دستور آخر باید ببرتت به نقطه‌ی شروع."
+
+msgid   "You are not in the throne room."
+msgstr  "تو اتاق تخت نیستی."
+
+#, sh-format
+msgid   "You have been teleported to"
+msgstr  "تله‌پورت شدی به"

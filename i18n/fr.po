@@ -175,6 +175,7 @@ msgstr  "Erreur : vous n'avez pas le droit d'exécuter cette commande."
 msgid   "Error: you shouldn't run GameShell as root!"
 msgstr  "Erreur: il ne faut pas lancer GameShell avec l'utilisateur root !"
 
+#, sh-printf-format
 msgid   "Is this information correct? [Y/n]"
 msgstr  "Est-ce que ces informations sont correctes ? [O/n]"
 
@@ -186,12 +187,15 @@ msgstr  "La mission $MISSION_NB a été annulée"
 msgid   "N"
 msgstr  "N"
 
+#, sh-printf-format
 msgid   "Player's email:"
 msgstr  "Email du joueur :"
 
+#, sh-printf-format
 msgid   "Player's name:"
 msgstr  "Nom du joueur :"
 
+#, sh-printf-format
 msgid   "Press Enter to continue."
 msgstr  "Appuyez sur Entrée pour continuer."
 
@@ -211,6 +215,7 @@ msgstr  "Le répertoire $GSH_CONFIG contient des méta-données provenant d'une 
 msgid   "The latest version of GameShell is available at"
 msgstr  "La dernière version de GameShell est disponible sur"
 
+#, sh-printf-format
 msgid   "There are stopped jobs in your session.\n"
         "Those processes will be terminated.\n"
         "You can get the list of those jobs with\n"
@@ -346,3 +351,7 @@ msgstr  "utilisez 'gsh help' pour obtenir une liste de commandes possibles"
 # abbreviation for "yes" (lowercase)
 msgid   "y"
 msgstr  "o"
+
+#, fuzzy, sh-format
+msgid   "progress was saved in $SAVEFILE"
+msgstr  "la progression a été sauvée dans $GSH_SAVEFILE"

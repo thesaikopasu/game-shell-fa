@@ -1,0 +1,23 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_building/Throne_room/Kings_quarter"
+msgstr  "$GSH_HOME/ghale/sakhteman_asli/otagh_taj/hoze_padeshah"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "The command 'man' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'man-db')"
+msgstr  "دستور 'man' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'man-db' رو نصب کن)"
+
+msgid   "You are not in the King's quarter!"
+msgstr  "تو اتاق پادشاه نیستی!"

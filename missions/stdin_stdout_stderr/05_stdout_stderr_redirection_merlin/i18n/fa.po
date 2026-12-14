@@ -1,0 +1,35 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Observatory"
+msgstr  "$GSH_HOME/ghale/rasadkhane"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, c-format
+msgid   "Error: %s takes no argument."
+msgstr  "خطا: %s هیچ ورودی‌ای نمی‌گیره."
+
+msgid   "THESECRETKEYISONSTDERR"
+msgstr  "THESECRETKEYISONSTDERR"
+
+msgid   "That's correct, but you need to use a redirection to complete this mission!"
+msgstr  "درسته، ولی برای تموم کردن این مأموریت باید از ریدایرکت استفاده کنی!"
+
+msgid   "That's not the correct key!"
+msgstr  "این کلید درست نیست!"
+
+msgid   "What is the secret key?"
+msgstr  "کلید مخفی چیه؟"
+
+msgid   "star_chart"
+msgstr  "naghshe_setare"

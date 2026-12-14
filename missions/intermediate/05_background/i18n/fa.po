@@ -1,0 +1,33 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Great, that looked good!"
+msgstr  "عالی بود!"
+
+msgid   "Let's have a look:"
+msgstr  "بذار یه نگاه بندازیم:"
+
+#, sh-format
+msgid   "Mmm... I didn't see anything."
+msgstr  "هوم... من چیزی ندیدم."
+
+#, sh-format
+msgid   "Mmm... I only saw $NB fireworks. That's not enough."
+msgstr  "هوم... من فقط $NB آتش‌بازی دیدم. کافی نیست."
+
+msgid   "NOTE: you need to make sure the pyrotechnician sees all the fireworks while he is waiting."
+msgstr  "نکته: باید مطمئن بشی آتش‌باز‌کار همه‌ی آتش‌بازی‌ها رو وقتی منتظره می‌بینه."
+
+msgid   "flarigo"
+msgstr  "jangal_jadooee"

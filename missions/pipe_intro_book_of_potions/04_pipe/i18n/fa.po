@@ -1,0 +1,29 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Mountain/Cave"
+msgstr  "$GSH_HOME/kuhistan/ghar"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "Book_of_potions"
+msgstr  "ketab_pushoon"
+
+msgid   "You altered the book..."
+msgstr  "کتاب رو تغییر دادی..."
+
+msgid   "You are not in the cave with Servillus!"
+msgstr  "تو غارِ سرویلوس نیستی!"
+
+msgid   "You have not used the 'tail' command!"
+msgstr  "از دستور 'tail' استفاده نکردی!"
+
+msgid   "Your previous command does not give the expected result..."
+msgstr  "دستور قبلیت نتیجه‌ی مورد انتظار رو نمی‌ده..."
+
+msgid   "page"
+msgstr  "safhe"

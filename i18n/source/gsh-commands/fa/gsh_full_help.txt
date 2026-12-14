@@ -1,0 +1,31 @@
+لیست کامل دستورات GameShell
+=============================
+
+این لیست دستورات باید به‌صورت یک صفحه‌ی دستور (manual) در Unix هم
+در دسترس باشد:
+
+  man gsh
+
+
+دستورات بازیکن
+---------------
+
+INCLUDE fa/commands_standard.txt
+
+
+دستورات مدیریتی
+----------------
+
+INCLUDE fa/commands_admin.txt
+
+
+دستورات اضافی
+--------------
+
+INCLUDE fa/commands_misc.txt
+
+
+دستورات توسعه‌دهنده
+-------------------
+
+INCLUDE fa/commands_dev.txt

@@ -1,0 +1,32 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_building/Throne_room/Kings_quarter"
+msgstr  "$GSH_HOME/ghale/sakhteman_asli/otagh_taj/hoze_padeshah"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "That's not the real combination!"
+msgstr  "این ترکیب واقعی نیست!"
+
+#, sh-format
+msgid   "The command 'man' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'man-db')"
+msgstr  "دستور 'man' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'man-db' رو نصب کن)"
+
+msgid   "What's the combination to open the King's safe?"
+msgstr  "ترکیب باز کردن گاوصندوق پادشاه چیه؟"
+
+msgid   "note"
+msgstr  "yaddasht"
+
+msgid   "secret_note"
+msgstr  "yaddasht_makhfi"

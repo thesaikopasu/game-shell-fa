@@ -1,0 +1,45 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden/Maze"
+msgstr  "$GSH_HOME/bagh/hezartoo"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MISSION_NAME)."
+msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
+
+msgid   "The diamond in your chest is not valid!"
+msgstr  "الماسی که تو صندوقته معتبر نیست!"
+
+msgid   "The diamond is not in the chest!"
+msgstr  "الماس تو صندوق نیست!"
+
+msgid   "The diamond is still in the maze."
+msgstr  "الماس هنوز تو هزارتوه."
+
+msgid   "There are too many diamonds in the maze!"
+msgstr  "الماس‌های زیادی تو هزارتو هست!"
+
+msgid   "There is no diamond in your chest."
+msgstr  "هیچ الماسی تو صندوقت نیست."
+
+msgid   "diamond"
+msgstr  "almas"
+
+msgid   "stone"
+msgstr  "sang"

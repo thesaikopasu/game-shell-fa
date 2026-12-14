@@ -3,10 +3,33 @@
 unset LS_COLORS
 unset EDITOR
 
+# $GSH_CONFIG / $GSH_LIB / $GSH_BIN are set by lib/profile.sh (sourced by
+# start.sh before this file is sourced).  If this file is sourced in a
+# context where GSH_CONFIG is not yet defined, fall back to a sensible
+# default so that the language pin still works.
+[ -z "$GSH_CONFIG" ] && GSH_CONFIG="$GSH_ROOT/.config"
+[ -z "$GSH_LIB" ] && GSH_LIB="$GSH_ROOT/lib"
+[ -z "$GSH_BIN" ] && GSH_BIN="$GSH_ROOT/.bin"
+
 # get this game's configuration
 [ -f "$GSH_CONFIG"/config.sh ] && . "$GSH_CONFIG"/config.sh
 
 export PATH=$PATH:$GSH_BIN
+
+# pinned archive language: if this save was built from a language-pinned
+# archive, keep the world in that language even if the player passes a
+# different -L on resume (a language switch mid-game is what creates a
+# second, mixed-language world — see issues #100 / #190).  This line is
+# injected by utils/gameshell_archive.sh when -L is given; it is a no-op
+# for a generic (non-pinned) archive because GSH_DEFAULT_LANGUAGE is empty.
+if [ -n "$GSH_DEFAULT_LANGUAGE" ]
+then
+  if [ -n "$LANGUAGE" ] && [ "$LANGUAGE" != "$GSH_DEFAULT_LANGUAGE" ]
+  then
+    echo "gsh: note: language locked to '$GSH_DEFAULT_LANGUAGE' for this game; ignoring -L $LANGUAGE" >&2
+  fi
+  export LANGUAGE="$GSH_DEFAULT_LANGUAGE"
+fi
 
 # source definition of `gsh` command
 # shellcheck source=./lib/gameshell.sh

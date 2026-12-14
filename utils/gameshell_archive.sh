@@ -268,6 +268,24 @@ fi
 # remove unwanted languages
 if [ -n "$LANGUAGES" ]
 then
+  # pin the default language into start.sh so a resumed save keeps its
+  # language even when -L is not passed (see GSH_DEFAULT_LANGUAGE).
+  first_lang=$(echo "$LANGUAGES" | cut -d, -f1 | sed 's/\*//; s/\$//')
+  dest_start="$TMP_DIR/$NAME/start.sh"
+  if [ -n "$first_lang" ] && [ -f "$dest_start" ]
+  then
+    sed -i "s/^GSH_DEFAULT_LANGUAGE=.*/GSH_DEFAULT_LANGUAGE=\"$first_lang\"/" "$dest_start"
+  fi
+  # also pin it into lib/gshrc so that a save built at runtime from this
+  # game keeps the pinned language: lib/gshrc is sourced on every start,
+  # and a self-extracting save carries the same lib/gshrc.
+  # NOTE: the copy into $TMP_DIR/$NAME was already made (line ~166), so we
+  # must patch the *destination* file, not $GSH_ROOT.
+  dest_gshrc="$TMP_DIR/$NAME/lib/gshrc"
+  if [ -n "$first_lang" ] && [ -f "$dest_gshrc" ]
+  then
+    sed -i "s|^export PATH=.*|&\n# pinned archive language (see issues #100/#190)\nGSH_DEFAULT_LANGUAGE=\"$first_lang\"|" "$dest_gshrc"
+  fi
   printf "removing unwanted languages: "
   # remove po files
   find "$GSH_ROOT" -path "*/i18n/*.po" | while read -r po_file

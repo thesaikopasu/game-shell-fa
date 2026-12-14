@@ -1,0 +1,28 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Cellar"
+msgstr  "$GSH_HOME/ghale/zirzamin"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "There still are spiders in the cellar!"
+msgstr  "هنوز عنکبوت تو زیرزمین هست!"
+
+msgid   "You removed a bat!"
+msgstr  "یه خفاش رو پاک کردی!"
+
+msgid   "bat"
+msgstr  "khofash"
+
+msgid   "spider"
+msgstr  "ankaboot"

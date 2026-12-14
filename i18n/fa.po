@@ -1,0 +1,360 @@
+msgid   ""
+msgstr  "Project-Id-Version: GameShell\n"
+        "PO-Revision-Date: 2026-12-14\n"
+        "Language-Team: Persian <farsi@li.org>\n"
+        "Language: fa_IR\n"
+        "MIME-Version: 1.0\n"
+        "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+        "Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#, sh-format
+msgid   "$GSH_ROOT/i18n/gsh-full-help/en.txt"
+msgstr  "$GSH_ROOT/i18n/gsh-full-help/fa.txt"
+
+#, sh-format
+msgid   "$GSH_ROOT/i18n/gsh-help/en.txt"
+msgstr  "$GSH_ROOT/i18n/gsh-help/fa.txt"
+
+#, sh-format
+msgid   "$GSH_ROOT/i18n/gameshell-init-msg-short/en.txt"
+msgstr  "$GSH_ROOT/i18n/gameshell-init-msg-short/fa.txt"
+
+#, sh-format
+msgid   "$GSH_ROOT/i18n/gameshell-init-msg/en.txt"
+msgstr  "$GSH_ROOT/i18n/gameshell-init-msg/fa.txt"
+
+#, sh-format
+msgid   "$GSH_ROOT/i18n/gameshell-welcome/en.txt"
+msgstr  "$GSH_ROOT/i18n/gameshell-welcome/fa.txt"
+
+#, sh-format
+msgid   "$GSH_ROOT/i18n/start-full-help/en.txt"
+msgstr  "$GSH_ROOT/i18n/start-full-help/fa.txt"
+
+#, sh-format
+msgid   "$GSH_ROOT/i18n/start-help/en.txt"
+msgstr  "$GSH_ROOT/i18n/start-help/fa.txt"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+#, sh-format
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+#, sh-format
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "$nb_failed_tests failures out of $nb_tests tests"
+msgstr  "$nb_failed_tests شکست از $nb_tests تست"
+
+#, sh-format
+msgid   "$nb_tests successful tests"
+msgstr  "$nb_tests تست موفق"
+
+#, awk-format
+msgid   "%d authentification failure"
+msgid_plural    "%d authentification failures"
+msgstr[0]       "%d شکست در احراز هویت"
+msgstr[1]       "%d شکست در احراز هویت"
+
+#, awk-format
+msgid   "%d mission cancelled for missing dependencies:"
+msgid_plural    "%d missions cancelled for missing dependencies:"
+msgstr[0]       "%d مأموریت به دلیل نبودن وابستگی‌ها لغو شد:"
+msgstr[1]       "%d مأموریت به دلیل نبودن وابستگی‌ها لغو شد:"
+
+#, awk-format
+msgid   "%d mission passed using the auto.sh script:"
+msgid_plural    "%d missions passed using the auto.sh script:"
+msgstr[0]       "%d مأموریت با استفاده از اسکریپت auto.sh انجام شد:"
+msgstr[1]       "%d مأموریت با استفاده از اسکریپت auto.sh انجام شد:"
+
+#, awk-format
+msgid   "%d mission passed:"
+msgid_plural    "%d missions passed:"
+msgstr[0]       "%d مأموریت انجام شد:"
+msgstr[1]       "%d مأموریت انجام شد:"
+
+#, awk-format
+msgid   "%d mission skipped:"
+msgid_plural    "%d missions skipped:"
+msgstr[0]       "%d مأموریت رد شد:"
+msgstr[1]       "%d مأموریت رد شد:"
+
+msgid   "AUTOMATICALLY GENERATED ON STARTUP -- DO NOT MODIFY"
+msgstr  "به‌طور خودکار هنگام راه‌اندازی ساخته شده -- تغییر نده"
+
+msgid   "Available index files: "
+msgstr  "فایل‌های index موجود: "
+
+#, sh-format
+msgid   "Congratulations, mission $MISSION_NB has been successfully completed!"
+msgstr  "آفرین! مأموریت $MISSION_NB با موفقیت انجام شد!"
+
+#, sh-format
+msgid   "Error: _gsh_assert_check only accept 'true' and 'false' as argument."
+msgstr  "خطا: _gsh_assert_check فقط 'true' یا 'false' رو به‌عنوان ورودی می‌پذیره."
+
+msgid   "Error: a least one base function is not working properly.\n"
+        "Aborting!"
+msgstr  "خطا: دست‌کم یکی از توابع پایه درست کار نمی‌کنه.\n"
+        "لغو شد!"
+
+#, sh-format
+msgid   "Error: couldn't get mission number $MISSION_NB (from $fn_name)"
+msgstr  "خطا: نمی‌شه شماره‌ی مأموریت $MISSION_NB رو پیدا کرد (از $fn_name)"
+
+#, sh-format
+msgid   "Error: invalid mode (option -M): '-$OPTARG'"
+msgstr  "خطا: حالت نامعتبر (گزینه -M): '-$OPTARG'"
+
+#, sh-format
+msgid   "Error: invalid option: '-$OPTARG'"
+msgstr  "خطا: گزینه‌ی نامعتبر: '-$OPTARG'"
+
+#, sh-format
+msgid   "Error: missing parameter for option: '-$OPTARG'"
+msgstr  "خطا: پارامتر گزینه '-$OPTARG' در دسترس نیست"
+
+#, sh-format
+msgid   "Error: mission $MISSION_NB doesn't exist!"
+msgstr  "خطا: مأموریت $MISSION_NB وجود نداره!"
+
+#, sh-format
+msgid   "Error: mission $MISSION_NB doesn't have a test script."
+msgstr  "خطا: مأموریت $MISSION_NB اسکریپت تستی نداره."
+
+#, sh-format
+msgid   "Error: mission $MISSION_NB doesn't have an auto script."
+msgstr  "خطا: مأموریت $MISSION_NB اسکریپت خودکار نداره."
+
+#, sh-format
+msgid   "Error: mission $MISSION_NB is cancelled because some dependencies are not met."
+msgstr  "خطا: مأموریت $MISSION_NB لغو شد چون بعضی وابستگی‌ها در دسترس نیستن."
+
+#, sh-format
+msgid   "Error: no gsh command given."
+msgstr  "خطا: هیچ دستور gsh ای داده نشده."
+
+msgid   "Error: no mission was found!\n"
+        "Aborting."
+msgstr  "خطا: هیچ مأموریتی پیدا نشد!\n"
+        "لغو شد."
+
+msgid   "Error: save mode can only be 'index', 'simple' or 'overwrite'"
+msgstr  "خطا: حالت ذخیره فقط می‌تونه 'index'، 'simple' یا 'overwrite' باشه"
+
+msgid   "Error: the 'goto' command requires a mission number as argument."
+msgstr  "خطا: دستور 'goto' به یک شماره‌ی مأموریت به‌عنوان ورودی نیاز داره."
+
+msgid   "Error: the command 'gsh hardreset' shouldn't be run inside a subshell!"
+msgstr  "خطا: دستور 'gsh hardreset' نباید داخل یک زیر-شِل اجرا بشه!"
+
+msgid   "Error: the command 'gsh reset' shouldn't be run inside a subshell!"
+msgstr  "خطا: دستور 'gsh reset' نباید داخل یک زیر-شِل اجرا بشه!"
+
+msgid   "Error: this option is only available from an executable archive!"
+msgstr  "خطا: این گزینه فقط از داخل آرکایو قابل اجرا در دسترسه!"
+
+#, sh-format
+msgid   "Error: unknown gsh command '$cmd'."
+msgstr  "خطا: دستور gsh ناشناخته '$cmd'."
+
+#, sh-format
+msgid   "Error: unknown shell '$SHELL'.\n"
+        "Run GameShell with either bash or zsh."
+msgstr  "خطا: شِل ناشناخته '$SHELL'.\n"
+        "GameShell رو با bash یا zsh اجرا کن."
+
+msgid   "Error: wrong password."
+msgstr  "خطا: رمز عبور اشتباهه."
+
+msgid   "Error: you are not allowed to run this command."
+msgstr  "خطا: اجازه‌ی اجرای این دستور رو نداری."
+
+msgid   "Error: you shouldn't run GameShell as root!"
+msgstr  "خطا: نباید GameShell رو به‌عنوان root اجرا کنی!"
+
+#, sh-printf-format
+msgid   "Is this information correct? [Y/n]"
+msgstr  "این اطلاعات درسته؟ [B/n]"
+
+#, sh-format
+msgid   "Mission $MISSION_NB has been cancelled."
+msgstr  "مأموریت $MISSION_NB لغو شد."
+
+msgid   "N"
+msgstr  "K"
+
+#, sh-printf-format
+msgid   "Player's email:"
+msgstr  "ایمیل بازیکن:"
+
+#, sh-printf-format
+msgid   "Player's name:"
+msgstr  "اسم بازیکن:"
+
+#, sh-printf-format
+msgid   "Press Enter to continue."
+msgstr  "برای ادامه Enter رو بزن."
+
+msgid   "START OF COMMANDS HISTORY"
+msgstr  "آغاز تاریخچه‌ی دستورات"
+
+#, sh-format
+msgid   "Sorry, mission $MISSION_NB hasn't been completed."
+msgstr  "متأسفم، مأموریت $MISSION_NB هنوز کامل نشده."
+
+#, sh-format
+msgid   "The directory $GSH_CONFIG contains meta-data from a previous game.\n"
+        "Do you want to remove it and start a new game? [y/N]"
+msgstr  "دایرکتوری $GSH_CONFIG حاوی داده‌های یک بازی قبلیه.\n"
+        "می‌خوای پاکش کنم و بازی جدیدی شروع کنم؟ [b/B]"
+
+msgid   "The latest version of GameShell is available at"
+msgstr  "آخرین نسخه‌ی GameShell در دسترسه در"
+
+#, sh-printf-format
+msgid   "There are stopped jobs in your session.\n"
+        "Those processes will be terminated.\n"
+        "You can get the list of those jobs with\n"
+        "    $ jobs\n"
+        "Do you still want to quit? [y/n]"
+msgstr  "پروژه‌های متوقفی تو سشن‌ات هستن.\n"
+        "این پروسه‌ها خاتمه داده می‌شن.\n"
+        "می‌تونی لیست این کارا رو با\n"
+        "    $ jobs\n"
+        "به دست بیاری\n"
+        "همیشه می‌خوای بیای بیرون؟ [b/n]"
+
+#, sh-format
+msgid   "Use one of the following commands:"
+msgstr  "یکی از دستورات زیر رو استفاده کن:"
+
+#, sh-format
+msgid   "Warning: command line arguments are ignored when continuing a game ($args)"
+msgstr  "هشدار: آرگومان‌های خط فرمان هنگام ادامه دادن یک بازی نادیده گرفته می‌شن ($args)"
+
+#, sh-format
+msgid   "Warning: language is ignored when continuing a game ($args)"
+msgstr  "هشدار: زبان هنگام ادامه دادن یک بازی نادیده گرفته می‌شه ($args)"
+
+msgid   "Warning: the file 'treasure.sh' was sourced from a subshell.\n"
+        "You should use the command\n"
+        "  $ gsh reset"
+msgstr  "هشدار: فایل 'treasure.sh' از یک زیر-شِل لود شد.\n"
+        "باید از دستور\n"
+        "  $ gsh reset\n"
+        "استفاده کنی"
+
+msgid   "Warning: this mission was initialized in a subshell.\n"
+        "Run the command\n"
+        "    $ gsh reset\n"
+        "to make sure the mission is initialized properly."
+msgstr  "هشدار: این مأموریت داخل یک زیر-شِل آغاز شد.\n"
+        "دستور\n"
+        "    $ gsh reset\n"
+        "رو اجرا کن تا مطمئن بشی مأموریت درست آغاز شده."
+
+msgid   "While you are waiting, a bat flies by..."
+msgstr  "در حالی که منتظری، یک خفاش پرواز می‌کنه..."
+
+msgid   "While you are waiting, a caterpillar crawls by..."
+msgstr  "در حالی که منتظری، یک کرم ابریشم می‌ره..."
+
+msgid   "While you are waiting, a centipede crawls by..."
+msgstr  "در حالی که منتظری، یک صدپا می‌ره..."
+
+msgid   "While you are waiting, a duck swims by..."
+msgstr  "در حالی که منتظری، یک اردک شنا می‌کنه..."
+
+msgid   "While you are waiting, a fish swims by..."
+msgstr  "در حالی که منتظری، یک ماهی شنا می‌کنه..."
+
+msgid   "While you are waiting, a large fish swims by..."
+msgstr  "در حالی که منتظری، یک ماهی بزرگ شنا می‌کنه..."
+
+msgid   "While you are waiting, a snail goes by..."
+msgstr  "در حالی که منتظری، یک حلزون می‌ره..."
+
+msgid   "While you are waiting, a snake slithers by..."
+msgstr  "در حالی که منتظری، یک مار می‌خزد..."
+
+msgid   "While you are waiting, a spider crawls by..."
+msgstr  "در حالی که منتظری، یک عنکبوت می‌ره..."
+
+msgid   "While you are waiting, an ant crawls by..."
+msgstr  "در حالی که منتظری، یک مورچه می‌ره..."
+
+msgid   "While you are waiting, you see a fish swimming in circles..."
+msgstr  "در حالی که منتظری، یه ماهی رو می‌بینی که داره دایره‌وار شنا می‌کنه..."
+
+msgid   "Y"
+msgstr  "B"
+
+msgid   "You left GameShell's directory structure. Use\n"
+        "    $ cd\n"
+        "to go back to the GameShell's starting directory."
+msgstr  "از ساختار دایرکتوری‌های GameShell بیرون اومدی. استفاده کن از\n"
+        "    $ cd\n"
+        "برای برگشت به دایرکتوری شروعی GameShell."
+
+msgid   "[Press space to continue, q to quit\\.]"
+msgstr  "[برای ادامه space رو بزن، برای خروج q رو بزن]"
+
+msgid   "cancelled"
+msgstr  "لغو شد"
+
+msgid   "completed"
+msgstr  "انجام شد"
+
+msgid   "days"
+msgstr  "روز"
+
+msgid   "failed"
+msgstr  "شکست خورد"
+
+#, awk-format
+msgid   "game time: %s in %d session"
+msgid_plural    "game time: %s in %d sessions"
+msgstr[0]       "زمان بازی: %s در %d سشن"
+msgstr[1]       "زمان بازی: %s در %d سشن"
+
+msgid   "n"
+msgstr  "k"
+
+msgid   "optional"
+msgstr  "اختیاری"
+
+msgid   "password:"
+msgstr  "رمز عبور:"
+
+#, sh-format
+msgid   "progress was saved in $GSH_SAVEFILE"
+msgstr  "پیشرفت تو $GSH_SAVEFILE ذخیره شد"
+
+msgid   "skipped"
+msgstr  "رد شد"
+
+#, sh-format
+msgid   "test $nb_tests failed"
+msgstr  "تست $nb_tests شکست خورد"
+
+#, awk-format
+msgid   "total time: %s"
+msgstr  "مجموع زمان: %s"
+
+msgid   "use 'gsh help' to get a list of available commands"
+msgstr  "'gsh help' رو استفاده کن تا لیست دستورات موجود رو ببینی"
+
+msgid   "y"
+msgstr  "B"
+
+#, sh-format
+msgid   "progress was saved in $SAVEFILE"
+msgstr  "پیشرفت تو $SAVEFILE ذخیره شد"

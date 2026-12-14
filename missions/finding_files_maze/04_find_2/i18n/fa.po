@@ -1,0 +1,46 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden/Maze"
+msgstr  "$GSH_HOME/bagh/hezartoo"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MISSION_NAME)."
+msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
+
+#, sh-format
+msgid   "The command 'man' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'man-db')"
+msgstr  "دستور 'man' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'man-db' رو نصب کن)"
+
+msgid   "The ruby in your chest is not valid!"
+msgstr  "یاقوتی که تو صندوقته معتبر نیست!"
+
+msgid   "The ruby is not in the chest!"
+msgstr  "یاقوت تو صندوق نیست!"
+
+msgid   "The ruby is still in the maze!"
+msgstr  "یاقوت هنوز تو هزارتوه!"
+
+msgid   "There are too many rubys in the maze!"
+msgstr  "یاقوت‌های زیادی تو هزارتو هست!"
+
+msgid   "ruby"
+msgstr  "yaghoot"
+
+msgid   "stone"
+msgstr  "sang"

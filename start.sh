@@ -46,6 +46,12 @@ export GSH_AUTOSAVE=1
 export GSH_COLOR="OK"
 GSH_MODE="ANONYMOUS"
 GSH_EXPLICIT_LANGUAGE="false"
+# GSH_DEFAULT_LANGUAGE: the language this archive is built for. It is pinned
+# into the start.sh of a self-extracting save, so that when the player
+# resumes the game *without* passing -L the world keeps being (re)created in
+# the same language. See issues #100 / #190 (mixed-language directories).
+# Leave empty for a generic multi-language archive.
+GSH_DEFAULT_LANGUAGE=""
 # if GSH_NO_GETTEXT is non-empty, gettext won't be used anywhere, the only language will thus be English
 # export GSH_NO_GETTEXT=1  # DO NOT CHANGE OR REMOVE THIS LINE, it is used by utils/archive.sh
 RESET=""
@@ -161,6 +167,33 @@ do
   esac
 done
 shift $((OPTIND - 1))
+
+# Re-source the saved config so that the pinned default language
+# (GSH_DEFAULT_LANGUAGE) is visible even when start.sh is re-run from a
+# self-extracting save whose own start.sh was not rebuilt with the pin.
+# This makes the language pin robust across save generations.
+[ -f "$GSH_CONFIG"/config.sh ] && . "$GSH_CONFIG"/config.sh
+
+# if the player did not choose a language on the command line, fall back to
+# the language this archive was built for (GSH_DEFAULT_LANGUAGE). An explicit
+# -L always wins for a *new* game; for a continuing game the resume-logic
+# below (see "RESET=FALSE") re-pins the language to prevent a mixed-language
+# world (issues #100 / #190).
+if [ "$GSH_EXPLICIT_LANGUAGE" = false ] && [ -n "$GSH_DEFAULT_LANGUAGE" ]
+then
+  export LANGUAGE="$GSH_DEFAULT_LANGUAGE"
+fi
+# When continuing an existing game (config.sh already exists), the pinned
+# language wins over any -L on the command line, because switching language
+# mid-game is exactly what creates a second, mixed-language world.
+if [ -n "$GSH_DEFAULT_LANGUAGE" ] && [ -e "$GSH_CONFIG" ] && [ "$RESET" != TRUE ]
+then
+  if [ -n "$LANGUAGE" ] && [ "$LANGUAGE" != "$GSH_DEFAULT_LANGUAGE" ]
+  then
+    echo "$(eval_gettext "Warning: language is locked to '$GSH_DEFAULT_LANGUAGE' for this game; '-L' is ignored (a different language would create a second world).")" >&2
+  fi
+  export LANGUAGE="$GSH_DEFAULT_LANGUAGE"
+fi
 
 if [ $(id -u) -eq 0 ]
 then
@@ -294,12 +327,13 @@ Do you want to remove it and start a new game? [y/N]') "
 
   if [ "$RESET" = FALSE ]
   then
+    # (the language pin is enforced earlier, right after getopts + config
+    # re-source, so that it is visible even when start.sh is re-run from a
+    # self-extracting save that was not rebuilt with the pin)
     if [ "$#" -gt 0 ] || [ "$GSH_EXPLICIT_LANGUAGE" = true ]
     then
       args=$*
       [ "$#" -gt 0 ] && echo "$(eval_gettext 'Warning: command line arguments are ignored when continuing a game ($args)')" >&2
-      args=$LANGUAGE
-      [ "$GSH_EXPLICIT_LANGUAGE" = true ] &&  echo "$(eval_gettext 'Warning: language is ignored when continuing a game ($args)')" >&2
       echo "$(gettext 'Press Enter to continue.')" >&2
       read -r _
     fi
@@ -324,6 +358,18 @@ Do you want to remove it and start a new game? [y/N]') "
   # save current locale
   locale > "$GSH_CONFIG"/config.sh
   echo "export GSH_MODE=$GSH_MODE" >> "$GSH_CONFIG"/config.sh
+  # save the selected language: `locale` does NOT print the LANGUAGE
+  # variable on some systems (e.g. GNU/Linux when it is set via -L), so
+  # without this the language chosen with -L would be lost when the game
+  # is resumed, and world directories could be (re)created in a second
+  # language.  See issue #100 / #190.
+  # We store GSH_DEFAULT_LANGUAGE (not LANGUAGE) in config.sh so that a later
+  # -L cannot override the pinned language through the config file that
+  # lib/gshrc re-sources.  The pin is enforced by start.sh itself.
+  if [ -n "$GSH_DEFAULT_LANGUAGE" ]
+  then
+    echo "export GSH_DEFAULT_LANGUAGE=\"$GSH_DEFAULT_LANGUAGE\"" >> "$GSH_CONFIG"/config.sh
+  fi
   # TODO save other config (color ?)
 
   # save hash for admin password

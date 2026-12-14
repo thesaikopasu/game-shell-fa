@@ -1,0 +1,30 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Have you run the 'xeyes' command directly?"
+msgstr  "دستور 'xeyes' رو مستقیم اجرا کردی؟"
+
+#, sh-format
+msgid   "The command 'ps' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'procps')"
+msgstr  "دستور 'ps' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'procps' رو نصب کن)"
+
+#, sh-format
+msgid   "The command 'xeyes' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'x11-apps')"
+msgstr  "دستور 'xeyes' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'x11-apps' رو نصب کن)"
+
+#, sh-format
+msgid   "The variable DISPLAY is not defined.\nA running X server is required for mission $MISSION_NAME."
+msgstr  "متغیر DISPLAY تعریف نشده.\nبرای مأموریت $MISSION_NAME یه X server در حال اجرا لازمه."
+
+msgid   "There is no 'xeyes' process running."
+msgstr  "هیچ پردازه‌ی 'xeyes' در حال اجرا نیست."

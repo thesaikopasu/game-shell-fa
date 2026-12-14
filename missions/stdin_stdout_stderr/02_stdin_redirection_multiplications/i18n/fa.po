@@ -1,0 +1,38 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_building/Library"
+msgstr  "$GSH_HOME/ghale/sakhteman_asli/ketabkhane"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Greek_Latin_and_other_modern_languages"
+msgstr  "zaban_kehan_va_emrooze"
+
+msgid   "How_to_cheat_for_exams"
+msgstr  "chetor_dar_emtehan_boro"
+
+msgid   "Mathematics_101"
+msgstr  "riazi_101"
+
+msgid   "That's not even a number!"
+msgstr  "این که حتی عدد هم نیست!"
+
+msgid   "The book 'Mathematics_101' contains all the answers.\nJust copy all its lines to get perfect score."
+msgstr  "کتاب «riazi_101» همه‌ی جواب‌ها رو داره.\nفقط همه‌ی خط‌هاش رو کپی کن تا نمره‌ی کامل بگیری."
+
+#, sh-format
+msgid   "Too bad! The answer was $result..."
+msgstr  "حیف شد! جواب $result بود..."
+
+msgid   "Too slow! You need to give the answers in less than 10 seconds..."
+msgstr  "خیلی کند بودی! باید جواب‌ها رو تو کمتر از ۱۰ ثانیه بدی..."

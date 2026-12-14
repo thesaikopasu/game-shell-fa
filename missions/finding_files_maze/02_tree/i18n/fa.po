@@ -1,0 +1,40 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden/Maze"
+msgstr  "$GSH_HOME/bagh/hezartoo"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MISSION_NAME)."
+msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
+
+#, sh-format
+msgid   "The command 'tree' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'tree')"
+msgstr  "دستور 'tree' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'tree' رو نصب کن)"
+
+msgid   "The silver coin in you chest is invalid!"
+msgstr  "سکه‌ی نقره‌ای تو صندوقت معتبر نیست!"
+
+msgid   "There is no silver coin in your chest!"
+msgstr  "هیچ سکه‌ی نقره‌ای تو صندوقت نیست!"
+
+msgid   "There still are some silver coins in the maze!"
+msgstr  "هنوز چند سکه‌ی نقره تو هزارتو هست!"
+
+msgid   "silver_coin"
+msgstr  "sekke_noghre"

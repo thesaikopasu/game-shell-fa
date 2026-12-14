@@ -1,0 +1,41 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest"
+msgstr  "$GSH_HOME/jangal"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Chest"
+msgstr  "sandoogh"
+
+msgid   "Hut"
+msgstr  "hat"
+
+#, sh-format
+msgid   "The $dir_name directory does not exist!"
+msgstr  "پوشه‌ی $dir_name وجود نداره!"
+
+msgid   "You are back at the initial directory."
+msgstr  "برگشتی به شاخه‌ی اولیه."
+
+msgid   "You built too many chests in your hut!"
+msgstr  "تو کلبه‌ت صندوق زیادی ساختی!"
+
+msgid   "You built too many huts in the forest!"
+msgstr  "تو جنگل کلبه‌ی زیادی ساختی!"
+
+msgid   "You did not build a chest in your hut!"
+msgstr  "تو کلبه‌ت صندوق نساختی!"
+
+msgid   "You did not build a hut in the forest!"
+msgstr  "تو جنگل کلبه نساختی!"

@@ -1,0 +1,32 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Mountain/Cave"
+msgstr  "$GSH_HOME/kuhistan/ghar"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "Book_of_potions"
+msgstr  "ketab_pushoon"
+
+msgid   "If you know awk or sed, what are you doing playing GameShell?"
+msgstr  "اگه awk یا sed رو بلدی، چرا داری GameShell بازی می‌کنی؟"
+
+msgid   "You altered the book..."
+msgstr  "کتاب رو تغییر دادی..."
+
+msgid   "You are not in the cave with Servillus!"
+msgstr  "تو غارِ سرویلوس نیستی!"
+
+msgid   "You have not used a combination of 'head' and 'tail'!"
+msgstr  "از ترکیب 'head' و 'tail' استفاده نکردی!"
+
+msgid   "Your previous command does not give the expected result..."
+msgstr  "دستور قبلیت نتیجه‌ی مورد انتظار رو نمی‌ده..."
+
+msgid   "page"
+msgstr  "safhe"

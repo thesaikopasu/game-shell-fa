@@ -1,0 +1,41 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_tower/First_floor"
+msgstr  "$GSH_HOME/ghale/borj_asli/tabaghe_aval"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Problem with generation of random filename!"
+msgstr  "مشکل در ساختن اسم فایل تصادفی!"
+
+msgid   "The painting in your chest is invalid..."
+msgstr  "نقاشی‌ای که تو صندوقته معتبر نیست..."
+
+msgid   "The painting is not in the tower anymore..."
+msgstr  "نقاشی دیگه تو برج نیست..."
+
+msgid   "The painting is not in your chest..."
+msgstr  "نقاشی تو صندوقت نیست..."
+
+msgid   "There are too many paintings in your chest..."
+msgstr  "نقاشی‌های زیادی تو صندوقت هست..."
+
+msgid   "There is no painting in your chest..."
+msgstr  "هیچ نقاشی‌ای تو صندوقت نیست..."
+
+msgid   "painting"
+msgstr  "naghashi"

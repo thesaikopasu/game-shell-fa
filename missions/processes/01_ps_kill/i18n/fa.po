@@ -1,0 +1,27 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "Process names should be equal to the corresponding filename for mission $MISSION_NAME."
+msgstr  "اسم پردازه‌ها باید با اسم فایل مربوطه یکی باشه، برای مأموریت $MISSION_NAME."
+
+#, sh-format
+msgid   "The command 'ps' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'procps')"
+msgstr  "دستور 'ps' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'procps' رو نصب کن)"
+
+msgid   "The spell is still running!"
+msgstr  "طلسم هنوز فعاله!"
+
+msgid   "spell"
+msgstr  "jadoo"

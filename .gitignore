@@ -12,3 +12,8 @@ locale/
 /gameshell*
 game shell*
 boxes-data.awk
+
+# local build artifacts (see CHANGELOG.md)
+gsh-fa-build.sh
+messages.mo
+__pycache__/

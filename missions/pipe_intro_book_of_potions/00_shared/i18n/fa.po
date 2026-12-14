@@ -1,0 +1,35 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Mountain/Cave"
+msgstr  "$GSH_HOME/kuhistan/ghar"
+
+#, sh-format
+msgid   "$MISSION_DIR/book_of_potions/en.txt"
+msgstr  "$MISSION_DIR/book_of_potions/fa.txt"
+
+#, sh-format
+msgid   "$MISSION_DIR/torn_page5/en.txt"
+msgstr  "$MISSION_DIR/torn_page5/fa.txt"
+
+#, sh-format
+msgid   "$MISSION_DIR/torn_page6/en.txt"
+msgstr  "$MISSION_DIR/torn_page6/fa.txt"
+
+msgid   "Book_of_potions"
+msgstr  "ketab_pushoon"
+
+#, sh-format
+msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MISSION_NAME)."
+msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
+
+msgid   "cauldron"
+msgstr  "dig"
+
+msgid   "page"
+msgstr  "safhe"
+
+msgid   "table_of_contents"
+msgstr  "fehrest"

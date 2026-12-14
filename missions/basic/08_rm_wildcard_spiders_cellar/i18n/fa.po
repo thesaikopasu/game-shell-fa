@@ -1,0 +1,34 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Cellar"
+msgstr  "$GSH_HOME/ghale/zirzamin"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MISSION_NAME)."
+msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
+
+#, sh-format
+msgid   "Some bats have been modified!"
+msgstr  "بعضی از خفاش‌ها دست‌کاری شدن!"
+
+#, sh-format
+msgid   "There still are some spiders ($nb_spiders) in the cellar!"
+msgstr  "هنوز چند عنکبوت ($nb_spiders تا) تو زیرزمین هستن!"
+
+msgid   "bat"
+msgstr  "khofash"
+
+msgid   "spider"
+msgstr  "ankaboot"

@@ -1,7 +1,7 @@
 MANPATH = ../../../man
 HELPPATH = ../..
 
-LANGS = en fr
+LANGS = en fr fa
 MANPAGES = $(addsuffix .1, $(LANGS))
 HELPFILES = $(addsuffix .help, $(LANGS))
 FULLHELPFILES = $(addsuffix .full_help, $(LANGS))

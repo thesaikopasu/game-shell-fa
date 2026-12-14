@@ -167,6 +167,7 @@ msgstr  ""
 msgid   "Error: you shouldn't run GameShell as root!"
 msgstr  ""
 
+#, sh-printf-format
 msgid   "Is this information correct? [Y/n]"
 msgstr  ""
 
@@ -177,12 +178,15 @@ msgstr  ""
 msgid   "N"
 msgstr  ""
 
+#, sh-printf-format
 msgid   "Player's email:"
 msgstr  ""
 
+#, sh-printf-format
 msgid   "Player's name:"
 msgstr  ""
 
+#, sh-printf-format
 msgid   "Press Enter to continue."
 msgstr  ""
 
@@ -201,6 +205,7 @@ msgstr  ""
 msgid   "The latest version of GameShell is available at"
 msgstr  ""
 
+#, sh-printf-format
 msgid   "There are stopped jobs in your session.\n"
         "Those processes will be terminated.\n"
         "You can get the list of those jobs with\n"
@@ -321,4 +326,8 @@ msgid   "use 'gsh help' to get a list of available commands"
 msgstr  ""
 
 msgid   "y"
+msgstr  ""
+
+#, sh-format
+msgid   "progress was saved in $SAVEFILE"
 msgstr  ""

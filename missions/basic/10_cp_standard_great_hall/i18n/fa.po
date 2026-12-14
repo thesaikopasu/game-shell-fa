@@ -1,0 +1,41 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Great_hall"
+msgstr  "$GSH_HOME/ghale/salon_bozorg"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "I only wanted the standards!"
+msgstr  "من فقط پرچم‌ها رو می‌خواستم!"
+
+msgid   "I wanted all the standards!"
+msgstr  "همه‌ی پرچم‌ها رو می‌خواستم!"
+
+msgid   "You changed the contents of the great hall!"
+msgstr  "محتوای سالن بزرگ رو عوض کردی!"
+
+msgid   "decorative_shield"
+msgstr  "neshan_tazeeni"
+
+msgid   "stag_head"
+msgstr  "sar_eyol"
+
+msgid   "standard"
+msgstr  "estandard"
+
+msgid   "suit_of_armour"
+msgstr  "zereh"

@@ -1,0 +1,35 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "The command 'nano' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'nano')"
+msgstr  "دستور 'nano' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'nano' رو نصب کن)"
+
+#, sh-format
+msgid   "The file '$journal_file' doesn't exist..."
+msgstr  "فایل «$journal_file» وجود نداره..."
+
+#, sh-format
+msgid   "The file '$journal_file' is empty..."
+msgstr  "فایل «$journal_file» خالیه..."
+
+msgid   "journal"
+msgstr  "rooznam"
+
+#, sh-format
+msgid   "'$journal_file' is a directory!"
+msgstr  "«$journal_file» یه پوشه‌ست!"

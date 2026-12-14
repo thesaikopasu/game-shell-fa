@@ -1,0 +1,39 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+#, sh-format
+msgid   "$MISSION_DIR/gshrc/en.sh"
+msgstr  "$MISSION_DIR/gshrc/fa.sh"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "It seems you alias doesn't refer to the appropriate file ($target_path).\nMake sure to use an absolute path..."
+msgstr  "به نظر می‌رسه الیاست به فایل درست ($target_path) اشاره نمی‌کنه.\nمطمئن شو از مسیر مطلق استفاده می‌کنی..."
+
+#, sh-format
+msgid   "No alias '$alias_name' has been found..."
+msgstr  "هیچ الیاسی با اسم «$alias_name» پیدا نشد..."
+
+#, sh-format
+msgid   "The command 'nano' is required for mission $MISSION_NAME.\n(Debian / Ubuntu: install package 'nano')"
+msgstr  "دستور 'nano' برای مأموریت $MISSION_NAME لازمه.\n(دبیان / اوبونتو: بسته‌ی 'nano' رو نصب کن)"
+
+#, sh-format
+msgid   "Your alias doesn't use the command '$EDITOR'..."
+msgstr  "الیاست از دستور '$EDITOR' استفاده نمی‌کنه..."
+
+msgid   "journal"
+msgstr  "rooznam"

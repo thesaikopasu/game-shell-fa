@@ -1,0 +1,4 @@
+دستورات اختصاصی GameShell
+===========================
+
+INCLUDE fa/commands_standard.txt

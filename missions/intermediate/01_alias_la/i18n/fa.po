@@ -1,0 +1,25 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "The alias 'la' doesn't exist..."
+msgstr  "الیاس 'la' وجود نداره..."
+
+msgid   "The alias 'la' doesn't run 'ls -A'..."
+msgstr  "الیاس 'la' دستور 'ls -A' رو اجرا نمی‌کنه..."
+
+msgid   "The alias 'la' is invalid..."
+msgstr  "الیاس 'la' معتبر نیست..."
+
+msgid   "nice_rock"
+msgstr  "takhte_sang"

@@ -1,0 +1,39 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Great_hall"
+msgstr  "$GSH_HOME/ghale/salon_bozorg"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+#, sh-format
+msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MISSION_NAME)."
+msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
+
+msgid   "I only wanted the tapestries!"
+msgstr  "من فقط دیواری‌ها رو می‌خواستم!"
+
+msgid   "I wanted all the tapestries!"
+msgstr  "همه‌ی دیواری‌ها رو می‌خواستم!"
+
+msgid   "You changed the contents of the great hall!"
+msgstr  "محتوای سالن بزرگ رو عوض کردی!"
+
+msgid   "decorative_shield"
+msgstr  "neshan_tazeeni"
+
+msgid   "stag_head"
+msgstr  "sar_eyol"
+
+msgid   "suit_of_armour"
+msgstr  "zereh"
+
+msgid   "tapestry"
+msgstr  "divari"

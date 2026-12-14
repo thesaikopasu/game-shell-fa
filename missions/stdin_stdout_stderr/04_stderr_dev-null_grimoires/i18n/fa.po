@@ -1,0 +1,25 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Castle/Main_building/Library/Merlin_s_office"
+msgstr  "$GSH_HOME/ghale/sakhteman_asli/ketabkhane/daftar_merlin"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "Your previous command doesn't use the 'grep' command..."
+msgstr  "دستور قبلیت از 'grep' استفاده نمی‌کنه..."
+
+msgid   "grimoire"
+msgstr  "dastoor_joda"
+
+msgid   "Your command shouldn't generate error messages..."
+msgstr  "دستورت نباید پیام خطا تولید کنه..."

@@ -1,0 +1,53 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Forest/Hut/Chest"
+msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+
+#, sh-format
+msgid   "$GSH_HOME/Garden"
+msgstr  "$GSH_HOME/bagh"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+#, sh-format
+msgid   "The coin '$coin_name...' has a wrong file name..."
+msgstr  "سکه‌ی «$coin_name...» اسم فایلش غلطه..."
+
+#, sh-format
+msgid   "The coin '$coin_name...' has been tampered with..."
+msgstr  "سکه‌ی «$coin_name...» دست‌کاری شده..."
+
+#, sh-format
+msgid   "The coin '$coin_name...' is still in the garden!"
+msgstr  "سکه‌ی «$coin_name...» هنوز تو باغه!"
+
+#, sh-format
+msgid   "There are several '$coin_name...' in the garden!"
+msgstr  "چند تا «$coin_name...» تو باغ هست!"
+
+#, sh-format
+msgid   "There are several '$coin_name...' in your chest!"
+msgstr  "چند تا «$coin_name...» تو صندوقت هست!"
+
+#, sh-format
+msgid   "There is no '$coin_name...' in your chest!"
+msgstr  "هیچ «$coin_name...» تو صندوقت نیست!"
+
+msgid   "chest"
+msgstr  "sandoogh"
+
+msgid   "coin"
+msgstr  "sekke"
+
+msgid   "hut"
+msgstr  "hat"

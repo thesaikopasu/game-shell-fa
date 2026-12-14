@@ -1,0 +1,36 @@
+msgid   ""
+msgstr  "Content-Type: text/plain; charset=UTF-8\n"
+        "Content-Transfer-Encoding: 8bit\n"
+
+#, sh-format
+msgid   "$GSH_HOME/Stall"
+msgstr  "$GSH_HOME/dake"
+
+msgid   "$MISSION_DIR/goal/en.txt"
+msgstr  "$MISSION_DIR/goal/fa.txt"
+
+msgid   "$MISSION_DIR/skip/en.txt"
+msgstr  "$MISSION_DIR/skip/fa.txt"
+
+msgid   "$MISSION_DIR/treasure-msg/en.txt"
+msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
+
+msgid   "How much does the king owe?"
+msgstr  "پادشاه چقدر بدهکاره؟"
+
+msgid   "PAID"
+msgstr  "pardakht_shode"
+
+msgid   "That's not the right answer!"
+msgstr  "این جواب درست نیست!"
+
+#, sh-format
+msgid   "That's the right answer, but you used $nb_cmd commands!"
+msgstr  "جواب درسته، ولی $nb_cmd دستور استفاده کردی!"
+
+#, sh-format
+msgid   "The script 'generate_merchant_stall.sh' is necessary for mission $MISSION_NAME.\nMake sure the corresponding mission is included."
+msgstr  "اسکریپت 'generate_merchant_stall.sh' برای مأموریت $MISSION_NAME لازمه.\nمطمئن شو مأموریت مربوطه هم توی بازی هست."
+
+msgid   "the King"
+msgstr  "پادشاه"

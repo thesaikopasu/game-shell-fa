@@ -185,6 +185,7 @@ msgstr  "Errore: non hai i permessi per eseguire questo comando."
 msgid   "Error: you shouldn't run GameShell as root!"
 msgstr  "Errore: non dovresti eseguire GameShell come root!"
 
+#, sh-printf-format
 msgid   "Is this information correct? [Y/n]"
 msgstr  "Questa informazione é corretta? [S/n]"
 
@@ -195,12 +196,15 @@ msgstr  "La Missione $MISSION_NB é stata annullata."
 msgid   "N"
 msgstr  "N"
 
+#, sh-printf-format
 msgid   "Player's email:"
 msgstr  "Email giocatore:"
 
+#, sh-printf-format
 msgid   "Player's name:"
 msgstr  "Nome giocatore:"
 
+#, sh-printf-format
 msgid   "Press Enter to continue."
 msgstr  "Premi Invio per continuare."
 
@@ -220,6 +224,7 @@ msgstr  "La cartella $GSH_CONFIG contiene informazioni da una partita precedente
 msgid   "The latest version of GameShell is available at"
 msgstr  "L'ultima versione di GameShell é disponibile a"
 
+#, sh-printf-format
 msgid   "There are stopped jobs in your session.\n"
         "Those processes will be terminated.\n"
         "You can get the list of those jobs with\n"
@@ -353,3 +358,7 @@ msgstr  "usa 'gsh help' per avere la lista dei comandi disponibili"
 
 msgid   "y"
 msgstr  "s"
+
+#, sh-format
+msgid   "progress was saved in $SAVEFILE"
+msgstr  ""
