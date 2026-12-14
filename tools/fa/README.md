@@ -32,7 +32,7 @@ python3 tools/fa/rebuild_fa.py .
 از روت ریپو (خروجی در `dist/` می‌رود، نه روت):
 
 ```sh
-bash utils/gameshell_archive.sh -at -L 'en*,fa' -N dist/gameshell-fa
+bash utils/gameshell_archive.sh -at -L 'fa,en*' -N dist/gameshell-fa
 bash dist/gameshell-fa.sh            # زبان fa به‌صورت پیش‌فرض قفل است؛ نیازی به -L نیست
 ```
 

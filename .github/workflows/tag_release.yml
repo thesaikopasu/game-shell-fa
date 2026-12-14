@@ -22,7 +22,7 @@ jobs:
       - name: "Creating the archive (Persian build, locked to fa)"
         run: |
           git fetch --tags --force
-          ./utils/gameshell_archive.sh -at -L 'en*,fa' -N dist/gameshell-fa
+          ./utils/gameshell_archive.sh -at -L 'fa,en*' -N dist/gameshell-fa
 
       - name: "Create GitHub Release"
         uses: softprops/action-gh-release@v2

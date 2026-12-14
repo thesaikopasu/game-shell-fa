@@ -45,7 +45,7 @@ WORKDIR /home/${user}
 ADD --chown=gsh-user:gsh-user https://github.com/thesaikopasu/game-shell-fa/releases/download/latest/gameshell-fa.sh gameshell-fa.sh
 
 ### if you prefer to use a local customized version, build one first:
-###   ./utils/gameshell_archive.sh -at -L 'en*,fa' -N dist/gameshell-fa
+###   ./utils/gameshell_archive.sh -at -L 'fa,en*' -N dist/gameshell-fa
 ### then comment the preceeding ADD ... line and uncomment the next one
 ### (NOTE that you need to have generated a "dist/gameshell-fa.sh" file with
 ###  GSH_ROOT/utils/gameshell_archive.sh)

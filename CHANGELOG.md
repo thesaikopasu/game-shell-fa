@@ -89,7 +89,7 @@
 ## ۵) ساخت نسخه‌ی قابل انتشار
 
 ```bash
-bash utils/gameshell_archive.sh -at -L 'en*,fa' -N dist/gameshell-fa
+bash utils/gameshell_archive.sh -at -L 'fa,en*' -N dist/gameshell-fa
 # خروجی: dist/gameshell-fa.sh  (فایل خوداستخراج‌شونده، آماده‌ی انتشار در GitHub Releases)
 bash dist/gameshell-fa.sh   # زبان fa به‌صورت پیش‌فرض قفل شده؛ نیازی به -L نیست
 ```
