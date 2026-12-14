@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Cellar"
-msgstr  "$GSH_HOME/ghale/zirzamin"
+msgstr  "$GSH_HOME/Castle/Cellar"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -19,4 +19,4 @@ msgid   "You are not in the cellar..."
 msgstr  "تو زیرزمین نیستی..."
 
 msgid   "barrel_of_apples"
-msgstr  "sabad_sib"
+msgstr  "barrel_of_apples"

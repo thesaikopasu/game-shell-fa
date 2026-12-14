@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Regenerate ALL mission fa.po files from their template.pot, applying:
   1. goal/skip/treasure/... -> fa.txt mappings        (PATH_MAP)
-  2. a central NAME table: Persian *display* names, but LATIN
-     (transliterated) on-disk names, e.g. Castle -> ghale  (NAME_TABLE)
+  2. a central NAME table: on-disk names stay in English (Castle, Forest,
+     Hut/Chest, ...); Persian appears in the fa.txt prose only (NAME_TABLE)
   3. the Persian message translations                    (fa_text.TEXT_TABLE)
   4. KEEP_AS_IS strings (data files / byte-sensitive values)
 
@@ -34,111 +34,89 @@ PATH_MAP = {
 # latin transliterations of those Persian words so they can be typed on a
 # latin keyboard.
 NAME_TABLE = {
- # ---- world paths ----
- "$GSH_HOME/Castle/Cellar":
-   "$GSH_HOME/ghale/zirzamin",
- "$GSH_HOME/Castle/Great_hall":
-   "$GSH_HOME/ghale/salon_bozorg",
- "$GSH_HOME/Castle/Main_building/Library":
-   "$GSH_HOME/ghale/sakhteman_asli/ketabkhane",
- "$GSH_HOME/Castle/Main_building/Library/Merlin_s_office":
-   "$GSH_HOME/ghale/sakhteman_asli/ketabkhane/daftar_merlin",
- "$GSH_HOME/Castle/Main_building/Library/Merlin_s_office/Drawer":
-   "$GSH_HOME/ghale/sakhteman_asli/ketabkhane/daftar_merlin/kesho",
- "$GSH_HOME/Castle/Main_building/Throne_room":
-   "$GSH_HOME/ghale/sakhteman_asli/otagh_taj",
- "$GSH_HOME/Castle/Main_building/Throne_room/Kings_quarter":
-   "$GSH_HOME/ghale/sakhteman_asli/otagh_taj/hoze_padeshah",
- "$GSH_HOME/Castle/Main_tower/First_floor":
-   "$GSH_HOME/ghale/borj_asli/tabaghe_aval",
- "$GSH_HOME/Castle/Main_tower/First_floor/Second_floor/Top_of_the_tower":
-   "$GSH_HOME/ghale/borj_asli/tabaghe_aval/tabaghe_dovom/nokte_baladast",
- "$GSH_HOME/Castle/Observatory":
-   "$GSH_HOME/ghale/rasadkhane",
- "$GSH_HOME/Forest":
-   "$GSH_HOME/jangal",
- "$GSH_HOME/Forest/Hut/Chest":
-   "$GSH_HOME/jangal/hat/sandoogh",
- "$GSH_HOME/Garden":
-   "$GSH_HOME/bagh",
- "$GSH_HOME/Garden/Flower_garden":
-   "$GSH_HOME/bagh/bagh_gol",
- "$GSH_HOME/Garden/Maze":
-   "$GSH_HOME/bagh/hezartoo",
- "$GSH_HOME/Garden/Shed":
-   "$GSH_HOME/bagh/garaj",
- "$GSH_HOME/Mountain/Cave":
-   "$GSH_HOME/kuhistan/ghar",
- "$GSH_HOME/Stall":
-   "$GSH_HOME/dake",
-
- # ---- short file / directory names ----
- "Book_of_potions": "ketab_pushoon",
- "Chest": "sandoogh",
- "chest": "sandoogh",
- "Drawer": "kesho",
- "GolD_CoiN": "SekKe_TaLa",          # mixed case kept: mission tests case sensitivity
- "Greek_Latin_and_other_modern_languages": "zaban_kehan_va_emrooze",
- "How_to_cheat_for_exams": "chetor_dar_emtehan_boro",
- "Hut": "hat",
- "hut": "hat",
- "Lair_of_the_spider_queen": "lane_malake_ankaboot",
- "Mathematics_101": "riazi_101",
- "Merlin_s_chest": "sandoogh_merlin",
- "PAID": "pardakht_shode",
- "Safe": "gavsoghli",
- "baby_bat": "bache_khofash",
- "barrel_of_apples": "sabad_sib",
- "bat": "khofash",
- "boring_object": "shey_birang",
- "bottle": "botri",
- "bucket": "satl",
- "candle": "sham",
- "cauldron": "dig",
- "charmiglio": "shamshir_jadooee",
- "coal": "zoghal",
- "coin": "sekke",
- "copper_coin": "sekke_mes",
- "crown": "taj",
- "decorative_shield": "neshan_tazeeni",
- "diamond": "almas",
- "flarigo": "jangal_jadooee",
- "flowers": "gol",
- "gold_coin": "sekke_talaee",
- "grimoire": "dastoor_joda",
- "ink_and_scroll": "johar_va_poustak",
- "inventory.txt": "daftar_mohavvat.txt",
- "journal": "rooznam",
- "medal": "medal",
- "mischievous_imp": "jen_palid",
- "nice_fairy": "fari_khoshbakht",
- "nice_rock": "takhte_sang",
- "note": "yaddasht",
- "page": "safhe",
- "painting": "naghashi",
- "ruby": "yaghoot",
- "s_c_r_o_l_l": "poustak",
- "secret_message": "payam_makhfi",
- "secret_note": "yaddasht_makhfi",
- "secret_recipe": "dastoor_makhfi",
- "silver_coin": "sekke_noghre",
- "snowflake": "tufeye_yakh",
- "spell": "jadoo",
- "spider": "ankaboot",
- "spider_queen": "malake_ankaboot",
- "stag_head": "sar_eyol",
- "standard": "estandard",
- "star_chart": "naghshe_setare",
- "stone": "sang",
- "suit_of_armour": "zereh",
- "table_of_contents": "fehrest",
- "tapestry": "divari",
- "wheelbarrow": "gari_baghi",
-
- # intentionally NOT translated (must stay as-is on disk):
- #   firstnames.en / lastnames.en / objects.en -> data files shipped only as .en/.fr/.it
- #   qwerty        -> admin password the player has to type
- #   THESECRETKEYISONSTDERR -> char-by-char interleaving trick (byte length matters)
+    # On-disk names are the original English names (Castle, Forest,
+    # Hut/Chest, ...).  The Persian words appear only in the fa.txt
+    # prose.  (A Latin-transliterated variant, ghale/borj_asli/...,
+    # was considered and dropped at the maintainer's request.)
+    '$GSH_HOME/Castle/Cellar': '$GSH_HOME/Castle/Cellar',
+    '$GSH_HOME/Castle/Great_hall': '$GSH_HOME/Castle/Great_hall',
+    '$GSH_HOME/Castle/Main_building/Library': '$GSH_HOME/Castle/Main_building/Library',
+    '$GSH_HOME/Castle/Main_building/Library/Merlin_s_office': '$GSH_HOME/Castle/Main_building/Library/Merlin_s_office',
+    '$GSH_HOME/Castle/Main_building/Library/Merlin_s_office/Drawer': '$GSH_HOME/Castle/Main_building/Library/Merlin_s_office/Drawer',
+    '$GSH_HOME/Castle/Main_building/Throne_room': '$GSH_HOME/Castle/Main_building/Throne_room',
+    '$GSH_HOME/Castle/Main_building/Throne_room/Kings_quarter': '$GSH_HOME/Castle/Main_building/Throne_room/Kings_quarter',
+    '$GSH_HOME/Castle/Main_tower/First_floor': '$GSH_HOME/Castle/Main_tower/First_floor',
+    '$GSH_HOME/Castle/Main_tower/First_floor/Second_floor/Top_of_the_tower': '$GSH_HOME/Castle/Main_tower/First_floor/Second_floor/Top_of_the_tower',
+    '$GSH_HOME/Castle/Observatory': '$GSH_HOME/Castle/Observatory',
+    '$GSH_HOME/Forest': '$GSH_HOME/Forest',
+    '$GSH_HOME/Forest/Hut/Chest': '$GSH_HOME/Forest/Hut/Chest',
+    '$GSH_HOME/Garden': '$GSH_HOME/Garden',
+    '$GSH_HOME/Garden/Flower_garden': '$GSH_HOME/Garden/Flower_garden',
+    '$GSH_HOME/Garden/Maze': '$GSH_HOME/Garden/Maze',
+    '$GSH_HOME/Garden/Shed': '$GSH_HOME/Garden/Shed',
+    '$GSH_HOME/Mountain/Cave': '$GSH_HOME/Mountain/Cave',
+    '$GSH_HOME/Stall': '$GSH_HOME/Stall',
+    'Book_of_potions': 'Book_of_potions',
+    'Chest': 'Chest',
+    'chest': 'chest',
+    'Drawer': 'Drawer',
+    'GolD_CoiN': 'GolD_CoiN',
+    'Greek_Latin_and_other_modern_languages': 'Greek_Latin_and_other_modern_languages',
+    'How_to_cheat_for_exams': 'How_to_cheat_for_exams',
+    'Hut': 'Hut',
+    'hut': 'hut',
+    'Lair_of_the_spider_queen': 'Lair_of_the_spider_queen',
+    'Mathematics_101': 'Mathematics_101',
+    'Merlin_s_chest': 'Merlin_s_chest',
+    'PAID': 'PAID',
+    'Safe': 'Safe',
+    'baby_bat': 'baby_bat',
+    'barrel_of_apples': 'barrel_of_apples',
+    'bat': 'bat',
+    'boring_object': 'boring_object',
+    'bottle': 'bottle',
+    'bucket': 'bucket',
+    'candle': 'candle',
+    'cauldron': 'cauldron',
+    'charmiglio': 'charmiglio',
+    'coal': 'coal',
+    'coin': 'coin',
+    'copper_coin': 'copper_coin',
+    'crown': 'crown',
+    'decorative_shield': 'decorative_shield',
+    'diamond': 'diamond',
+    'flarigo': 'flarigo',
+    'flowers': 'flowers',
+    'gold_coin': 'gold_coin',
+    'grimoire': 'grimoire',
+    'ink_and_scroll': 'ink_and_scroll',
+    'inventory.txt': 'inventory.txt',
+    'journal': 'journal',
+    'medal': 'medal',
+    'mischievous_imp': 'mischievous_imp',
+    'nice_fairy': 'nice_fairy',
+    'nice_rock': 'nice_rock',
+    'note': 'note',
+    'page': 'page',
+    'painting': 'painting',
+    'ruby': 'ruby',
+    's_c_r_o_l_l': 's_c_r_o_l_l',
+    'secret_message': 'secret_message',
+    'secret_note': 'secret_note',
+    'secret_recipe': 'secret_recipe',
+    'silver_coin': 'silver_coin',
+    'snowflake': 'snowflake',
+    'spell': 'spell',
+    'spider': 'spider',
+    'spider_queen': 'spider_queen',
+    'stag_head': 'stag_head',
+    'standard': 'standard',
+    'star_chart': 'star_chart',
+    'stone': 'stone',
+    'suit_of_armour': 'suit_of_armour',
+    'table_of_contents': 'table_of_contents',
+    'tapestry': 'tapestry',
+    'wheelbarrow': 'wheelbarrow',
 }
 
 TEXT_TABLE = fa_text.TEXT_TABLE

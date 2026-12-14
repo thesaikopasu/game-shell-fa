@@ -4,24 +4,24 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Garden/Flower_garden"
-msgstr  "$GSH_HOME/bagh/bagh_gol"
+msgstr  "$GSH_HOME/Garden/Flower_garden"
 
 #, sh-format
 msgid   "$GSH_HOME/Garden/Maze"
-msgstr  "$GSH_HOME/bagh/hezartoo"
+msgstr  "$GSH_HOME/Garden/Maze"
 
 #, sh-format
 msgid   "$GSH_HOME/Garden/Shed"
-msgstr  "$GSH_HOME/bagh/garaj"
+msgstr  "$GSH_HOME/Garden/Shed"
 
 msgid   "You are back at the entrance of the maze..."
 msgstr  "برگشتی به ورودی هزارتو..."
 
 msgid   "bucket"
-msgstr  "satl"
+msgstr  "bucket"
 
 msgid   "flowers"
-msgstr  "gol"
+msgstr  "flowers"
 
 msgid   "wheelbarrow"
-msgstr  "gari_baghi"
+msgstr  "wheelbarrow"

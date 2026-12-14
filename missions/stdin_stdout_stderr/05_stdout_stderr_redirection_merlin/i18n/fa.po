@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Observatory"
-msgstr  "$GSH_HOME/ghale/rasadkhane"
+msgstr  "$GSH_HOME/Castle/Observatory"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -32,4 +32,4 @@ msgid   "What is the secret key?"
 msgstr  "کلید مخفی چیه؟"
 
 msgid   "star_chart"
-msgstr  "naghshe_setare"
+msgstr  "star_chart"

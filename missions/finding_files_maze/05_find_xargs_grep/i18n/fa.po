@@ -4,11 +4,11 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Forest/Hut/Chest"
-msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+msgstr  "$GSH_HOME/Forest/Hut/Chest"
 
 #, sh-format
 msgid   "$GSH_HOME/Garden/Maze"
-msgstr  "$GSH_HOME/bagh/hezartoo"
+msgstr  "$GSH_HOME/Garden/Maze"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -39,7 +39,7 @@ msgid   "There is no diamond in your chest."
 msgstr  "هیچ الماسی تو صندوقت نیست."
 
 msgid   "diamond"
-msgstr  "almas"
+msgstr  "diamond"
 
 msgid   "stone"
-msgstr  "sang"
+msgstr  "stone"

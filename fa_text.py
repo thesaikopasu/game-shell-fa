@@ -161,7 +161,7 @@ TEXT_TABLE = {
    "الیاس 'la' معتبر نیست...",
 
  "The book 'Mathematics_101' contains all the answers.\nJust copy all its lines to get perfect score.":
-   "کتاب «riazi_101» همه‌ی جواب‌ها رو داره.\nفقط همه‌ی خط‌هاش رو کپی کن تا نمره‌ی کامل بگیری.",
+   "کتاب «Mathematics_101» همه‌ی جواب‌ها رو داره.\nفقط همه‌ی خط‌هاش رو کپی کن تا نمره‌ی کامل بگیری.",
 
  "The coin '$coin_name' has been tampered with...":
    "سکه‌ی «$coin_name» دست‌کاری شده...",

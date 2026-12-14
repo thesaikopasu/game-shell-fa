@@ -23,4 +23,4 @@ msgid   "You'll need to do better than that to kill my spell!"
 msgstr  "برای کشتن طلسم من باید بهتر از این باشی!"
 
 msgid   "spell"
-msgstr  "jadoo"
+msgstr  "spell"

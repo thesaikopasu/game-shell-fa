@@ -4,14 +4,14 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Mountain/Cave"
-msgstr  "$GSH_HOME/kuhistan/ghar"
+msgstr  "$GSH_HOME/Mountain/Cave"
 
 #, sh-format
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
 
 msgid   "Book_of_potions"
-msgstr  "ketab_pushoon"
+msgstr  "Book_of_potions"
 
 msgid   "If you know awk or sed, what are you doing playing GameShell?"
 msgstr  "اگه awk یا sed رو بلدی، چرا داری GameShell بازی می‌کنی؟"
@@ -29,4 +29,4 @@ msgid   "Your previous command does not give the expected result..."
 msgstr  "دستور قبلیت نتیجه‌ی مورد انتظار رو نمی‌ده..."
 
 msgid   "page"
-msgstr  "safhe"
+msgstr  "page"

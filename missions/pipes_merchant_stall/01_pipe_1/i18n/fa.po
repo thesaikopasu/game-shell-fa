@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Stall"
-msgstr  "$GSH_HOME/dake"
+msgstr  "$GSH_HOME/Stall"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -19,7 +19,7 @@ msgid   "How much does the king owe?"
 msgstr  "پادشاه چقدر بدهکاره؟"
 
 msgid   "PAID"
-msgstr  "pardakht_shode"
+msgstr  "PAID"
 
 msgid   "That's not the right answer!"
 msgstr  "این جواب درست نیست!"

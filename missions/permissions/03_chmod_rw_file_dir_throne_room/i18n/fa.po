@@ -4,11 +4,11 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Main_building/Throne_room"
-msgstr  "$GSH_HOME/ghale/sakhteman_asli/otagh_taj"
+msgstr  "$GSH_HOME/Castle/Main_building/Throne_room"
 
 #, sh-format
 msgid   "$GSH_HOME/Forest/Hut/Chest"
-msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+msgstr  "$GSH_HOME/Forest/Hut/Chest"
 
 #, sh-format
 msgid   "$MISSION_DIR/goal/en.txt"
@@ -22,7 +22,7 @@ msgid   "$MISSION_DIR/treasure-msg/en.txt"
 msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
 
 msgid   "Safe"
-msgstr  "gavsoghli"
+msgstr  "Safe"
 
 msgid   "The crown in your chest is a fake!"
 msgstr  "تاجی که تو صندوقته تقلبیه!"
@@ -40,4 +40,4 @@ msgid   "What are the 3 digits inscribed on the base of the crown?"
 msgstr  "اون ۳ رقمی که زیر تاج حک شده چیه؟"
 
 msgid   "crown"
-msgstr  "taj"
+msgstr  "crown"

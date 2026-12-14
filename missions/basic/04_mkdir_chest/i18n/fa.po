@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Forest"
-msgstr  "$GSH_HOME/jangal"
+msgstr  "$GSH_HOME/Forest"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -16,10 +16,10 @@ msgid   "$MISSION_DIR/treasure-msg/en.txt"
 msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
 
 msgid   "Chest"
-msgstr  "sandoogh"
+msgstr  "Chest"
 
 msgid   "Hut"
-msgstr  "hat"
+msgstr  "Hut"
 
 #, sh-format
 msgid   "The $dir_name directory does not exist!"

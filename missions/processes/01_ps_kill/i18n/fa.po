@@ -24,4 +24,4 @@ msgid   "The spell is still running!"
 msgstr  "طلسم هنوز فعاله!"
 
 msgid   "spell"
-msgstr  "jadoo"
+msgstr  "spell"

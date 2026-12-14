@@ -4,11 +4,11 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Forest/Hut/Chest"
-msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+msgstr  "$GSH_HOME/Forest/Hut/Chest"
 
 #, sh-format
 msgid   "$GSH_HOME/Garden/Maze"
-msgstr  "$GSH_HOME/bagh/hezartoo"
+msgstr  "$GSH_HOME/Garden/Maze"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -28,7 +28,7 @@ msgid   "Dummy mission '$DUMMY_MISSION' is required for mission $MISSION_NB ($MI
 msgstr  "مأموریت کمکی «$DUMMY_MISSION» برای مأموریت $MISSION_NB ($MISSION_NAME) لازمه."
 
 msgid   "GolD_CoiN"
-msgstr  "SekKe_TaLa"
+msgstr  "GolD_CoiN"
 
 msgid   "Some of the coins are not in your chest!"
 msgstr  "بعضی از سکه‌ها تو صندوقت نیستن!"
@@ -44,7 +44,7 @@ msgid   "There still are some gold coins in the maze!"
 msgstr  "هنوز چند سکه‌ی طلا تو هزارتو هست!"
 
 msgid   "coin"
-msgstr  "sekke"
+msgstr  "coin"
 
 msgid   "gold_coin"
-msgstr  "sekke_talaee"
+msgstr  "gold_coin"

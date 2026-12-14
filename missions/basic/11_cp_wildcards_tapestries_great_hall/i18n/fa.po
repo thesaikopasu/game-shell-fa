@@ -4,11 +4,11 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Great_hall"
-msgstr  "$GSH_HOME/ghale/salon_bozorg"
+msgstr  "$GSH_HOME/Castle/Great_hall"
 
 #, sh-format
 msgid   "$GSH_HOME/Forest/Hut/Chest"
-msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+msgstr  "$GSH_HOME/Forest/Hut/Chest"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -27,13 +27,13 @@ msgid   "You changed the contents of the great hall!"
 msgstr  "محتوای سالن بزرگ رو عوض کردی!"
 
 msgid   "decorative_shield"
-msgstr  "neshan_tazeeni"
+msgstr  "decorative_shield"
 
 msgid   "stag_head"
-msgstr  "sar_eyol"
+msgstr  "stag_head"
 
 msgid   "suit_of_armour"
-msgstr  "zereh"
+msgstr  "suit_of_armour"
 
 msgid   "tapestry"
-msgstr  "divari"
+msgstr  "tapestry"

@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Main_building/Throne_room/Kings_quarter"
-msgstr  "$GSH_HOME/ghale/sakhteman_asli/otagh_taj/hoze_padeshah"
+msgstr  "$GSH_HOME/Castle/Main_building/Throne_room/Kings_quarter"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -26,7 +26,7 @@ msgid   "What's the combination to open the King's safe?"
 msgstr  "ترکیب باز کردن گاوصندوق پادشاه چیه؟"
 
 msgid   "note"
-msgstr  "yaddasht"
+msgstr  "note"
 
 msgid   "secret_note"
-msgstr  "yaddasht_makhfi"
+msgstr  "secret_note"

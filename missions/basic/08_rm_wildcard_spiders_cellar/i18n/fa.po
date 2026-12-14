@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Cellar"
-msgstr  "$GSH_HOME/ghale/zirzamin"
+msgstr  "$GSH_HOME/Castle/Cellar"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -28,7 +28,7 @@ msgid   "There still are some spiders ($nb_spiders) in the cellar!"
 msgstr  "هنوز چند عنکبوت ($nb_spiders تا) تو زیرزمین هستن!"
 
 msgid   "bat"
-msgstr  "khofash"
+msgstr  "bat"
 
 msgid   "spider"
-msgstr  "ankaboot"
+msgstr  "spider"

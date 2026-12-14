@@ -13,7 +13,7 @@ msgid   "$MISSION_DIR/treasure-msg/en.txt"
 msgstr  "$MISSION_DIR/treasure-msg/fa.txt"
 
 msgid   "charmiglio"
-msgstr  "shamshir_jadooee"
+msgstr  "charmiglio"
 
 #, sh-format
 msgid   "It works! The special incantation is $CODE"

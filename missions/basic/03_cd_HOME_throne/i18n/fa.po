@@ -4,10 +4,10 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Main_building/Throne_room"
-msgstr  "$GSH_HOME/ghale/sakhteman_asli/otagh_taj"
+msgstr  "$GSH_HOME/Castle/Main_building/Throne_room"
 
 msgid   "$GSH_HOME/Castle/Cellar"
-msgstr  "$GSH_HOME/ghale/zirzamin"
+msgstr  "$GSH_HOME/Castle/Cellar"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"

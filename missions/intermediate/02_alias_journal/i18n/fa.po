@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Forest/Hut/Chest"
-msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+msgstr  "$GSH_HOME/Forest/Hut/Chest"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -36,4 +36,4 @@ msgid   "Your alias doesn't use the command '$EDITOR'..."
 msgstr  "الیاست از دستور '$EDITOR' استفاده نمی‌کنه..."
 
 msgid   "journal"
-msgstr  "rooznam"
+msgstr  "journal"

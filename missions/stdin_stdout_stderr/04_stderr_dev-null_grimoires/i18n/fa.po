@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Main_building/Library/Merlin_s_office"
-msgstr  "$GSH_HOME/ghale/sakhteman_asli/ketabkhane/daftar_merlin"
+msgstr  "$GSH_HOME/Castle/Main_building/Library/Merlin_s_office"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -19,7 +19,7 @@ msgid   "Your previous command doesn't use the 'grep' command..."
 msgstr  "دستور قبلیت از 'grep' استفاده نمی‌کنه..."
 
 msgid   "grimoire"
-msgstr  "dastoor_joda"
+msgstr  "grimoire"
 
 msgid   "Your command shouldn't generate error messages..."
 msgstr  "دستورت نباید پیام خطا تولید کنه..."

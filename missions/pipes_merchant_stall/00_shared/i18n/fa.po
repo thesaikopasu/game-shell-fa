@@ -4,16 +4,16 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Stall"
-msgstr  "$GSH_HOME/dake"
+msgstr  "$GSH_HOME/Stall"
 
 msgid   "%s bought %s for %d coppers%s"
 msgstr  "%s ، %s رو با %d سکه‌ی مسی خرید%s"
 
 msgid   "PAID"
-msgstr  "pardakht_shode"
+msgstr  "PAID"
 
 msgid   "boring_object"
-msgstr  "shey_birang"
+msgstr  "boring_object"
 
 msgid   "firstnames.en"
 msgstr  "firstnames.en"
@@ -25,7 +25,7 @@ msgid   "objects.en"
 msgstr  "objects.en"
 
 msgid   "s_c_r_o_l_l"
-msgstr  "poustak"
+msgstr  "s_c_r_o_l_l"
 
 msgid   "the King"
 msgstr  "پادشاه"

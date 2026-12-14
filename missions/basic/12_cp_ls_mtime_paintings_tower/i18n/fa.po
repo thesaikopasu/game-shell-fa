@@ -4,11 +4,11 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Main_tower/First_floor"
-msgstr  "$GSH_HOME/ghale/borj_asli/tabaghe_aval"
+msgstr  "$GSH_HOME/Castle/Main_tower/First_floor"
 
 #, sh-format
 msgid   "$GSH_HOME/Forest/Hut/Chest"
-msgstr  "$GSH_HOME/jangal/hat/sandoogh"
+msgstr  "$GSH_HOME/Forest/Hut/Chest"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -38,4 +38,4 @@ msgid   "There is no painting in your chest..."
 msgstr  "هیچ نقاشی‌ای تو صندوقت نیست..."
 
 msgid   "painting"
-msgstr  "naghashi"
+msgstr  "painting"

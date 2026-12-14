@@ -22,4 +22,4 @@ msgid   "The alias 'la' is invalid..."
 msgstr  "الیاس 'la' معتبر نیست..."
 
 msgid   "nice_rock"
-msgstr  "takhte_sang"
+msgstr  "nice_rock"

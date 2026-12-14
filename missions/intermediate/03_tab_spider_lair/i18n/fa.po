@@ -4,7 +4,7 @@ msgstr  "Content-Type: text/plain; charset=UTF-8\n"
 
 #, sh-format
 msgid   "$GSH_HOME/Castle/Cellar"
-msgstr  "$GSH_HOME/ghale/zirzamin"
+msgstr  "$GSH_HOME/Castle/Cellar"
 
 msgid   "$MISSION_DIR/goal/en.txt"
 msgstr  "$MISSION_DIR/goal/fa.txt"
@@ -20,7 +20,7 @@ msgid   "Good, but you took $nb_seconds seconds. You needed to take less than $M
 msgstr  "خوبه، ولی $nb_seconds ثانیه طول کشید. باید کمتر از $MAX_DELAY ثانیه می‌شد..."
 
 msgid   "Lair_of_the_spider_queen"
-msgstr  "lane_malake_ankaboot"
+msgstr  "Lair_of_the_spider_queen"
 
 #, sh-format
 msgid   "Perfect, it took you only $nb_seconds seconds to complete this mission!"
@@ -39,7 +39,7 @@ msgid   "You are not in the queen spider lair!"
 msgstr  "تو لونه‌ی عنکبوت ملکه نیستی!"
 
 msgid   "baby_bat"
-msgstr  "bache_khofash"
+msgstr  "baby_bat"
 
 msgid   "spider_queen"
-msgstr  "malake_ankaboot"
+msgstr  "spider_queen"

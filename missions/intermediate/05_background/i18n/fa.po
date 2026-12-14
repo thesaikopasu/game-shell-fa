@@ -30,4 +30,4 @@ msgid   "NOTE: you need to make sure the pyrotechnician sees all the fireworks w
 msgstr  "نکته: باید مطمئن بشی آتش‌باز‌کار همه‌ی آتش‌بازی‌ها رو وقتی منتظره می‌بینه."
 
 msgid   "flarigo"
-msgstr  "jangal_jadooee"
+msgstr  "flarigo"
