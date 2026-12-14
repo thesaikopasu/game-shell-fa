@@ -17,6 +17,13 @@ jobs:
       #   name: Install macOS deps
       #   run: |
       #     brew install coreutils pstree tree man-db
+      - name: Check Persian translations
+        run: |
+          for f in i18n/fa.po missions/*/i18n/fa.po missions/*/*/i18n/fa.po; do
+            [ -f "$f" ] || continue
+            msgfmt --check -o /dev/null "$f" || { echo "msgfmt failed: $f"; exit 1; }
+            if grep -q '^msgstr ""$' "$f"; then echo "empty msgstr in $f"; exit 1; fi
+          done
       - name: Run the tests
         run: |
             make tests-bash && make tests-zsh

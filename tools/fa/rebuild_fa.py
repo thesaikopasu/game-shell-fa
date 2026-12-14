@@ -11,6 +11,9 @@ of .po escapes (multi-line msgids keep their single \n, never \\n).
 """
 import os, sys, io, re, glob
 
+# fa_text.py lives next to this script (tools/fa/) since the repo cleanup;
+# make the import work no matter where the script is invoked from.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fa_text
 
 root = sys.argv[1] if len(sys.argv) > 1 else '.'

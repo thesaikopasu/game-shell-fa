@@ -1,7 +1,7 @@
 // Support for the Visual Studio Code Dev Containers extension.
 // For format details, see https://aka.ms/devcontainer.json.
 {
-	"name": "GameShell Dev Container",
+	"name": "GameShell-fa Dev Container",
 	"build": {
 		// Sets the run context to be the repository root.
 		"context": "..",
